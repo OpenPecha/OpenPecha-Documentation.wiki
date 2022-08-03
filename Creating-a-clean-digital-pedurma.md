@@ -1,5 +1,3 @@
-## Docs
-
 Steps that we have gone through preparing the opfs are as follow:
 
 - we have ocred the pedurma and format it in opf
