@@ -6,6 +6,8 @@
 - https://github.com/OpenPecha-Data/catalog/blob/master/data/alignments.csv
 
 
-# Scholar (semi-structured etext content) 
+# Scholar (semi-structured etext content)
+- https://github.com/OpenPecha-Data/O2FCA4A99
+- 
 
 # Professional (structured knowledge) 
