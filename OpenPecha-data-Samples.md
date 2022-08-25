@@ -9,8 +9,6 @@
 # Scholar (semi-structured etext content)
 
 - [Derge Diplomatic](https://github.com/OpenPecha-Data/DF8F32338)
-- [Narthang Diplomatic](https://github.com/OpenPecha-Data/D9755B799)
-- [Peking Diplomatic](https://github.com/OpenPecha-Data/D0A20E299)
 - [Open Edition](https://github.com/OpenPecha-Data/O2FCA4A99)
 
 # Professional (structured knowledge) 
