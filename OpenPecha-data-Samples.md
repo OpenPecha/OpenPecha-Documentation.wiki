@@ -10,8 +10,8 @@
 
 
 # Scholar (semi-structured etext content)
-
-- [Derge Diplomatic](https://github.com/OpenPecha-Data/DF8F32338)
+- I# Initial Pecha
+- [D# Diplomatic Edition](https://github.com/OpenPecha-Data/DF8F32338)
 - [Open Edition](https://github.com/OpenPecha-Data/O2FCA4A99)
 - [Alignment](https://github.com/OpenPecha-Data/A48897657)
 - [A# Alignment](https://github.com/OpenPecha-Data/A48897657/blob/main/A48897657.opa/meta.yml)
