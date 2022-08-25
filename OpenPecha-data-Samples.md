@@ -5,6 +5,8 @@
 - [OPF catalog](https://github.com/OpenPecha-Data/catalog/blob/master/data/catalog.csv - contains all instances of I#, D# and O#
 - [A# Alignment catalog](https://github.com/OpenPecha-Data/catalog/blob/master/data/alignments.csv)
 - [W# Work](https://github.com/OpenPecha-Data/works/blob/main/works/W24517D08.yml) - information about a work
+- [OPF Pecha](https://github.com/OpenPecha-Data/DF8F32338/blob/master/DF8F32338.opf/meta.yml)
+- [A# Alignment](https://github.com/OpenPecha-Data/A48897657/blob/main/A48897657.opa/meta.yml)
 
 
 # Scholar (semi-structured etext content)
