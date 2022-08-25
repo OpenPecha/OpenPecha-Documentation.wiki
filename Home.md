@@ -1,9 +1,6 @@
-# OpenPecha Wiki
-
-This wiki is home to discussions on various topics related to the OpenPecha development.
-
 ## Contents
 
+**About OpenPecha**
 * [OpenPecha-Data Samples](https://github.com/OpenPecha/Wiki/wiki/OpenPecha-data-Samples)
 
 
