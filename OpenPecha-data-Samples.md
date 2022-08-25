@@ -10,5 +10,6 @@
 
 - [Derge Diplomatic](https://github.com/OpenPecha-Data/DF8F32338)
 - [Open Edition](https://github.com/OpenPecha-Data/O2FCA4A99)
+- [Alignment](https://github.com/OpenPecha-Data/A48897657)
 
 # Professional (structured knowledge) 
