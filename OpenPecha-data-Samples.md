@@ -1,9 +1,10 @@
 # Librarian (metadata about etexts, unstructured content)
 
 - [BDRC graphs](https://gitlab.com/bdrc-data) - bibliographical information about Buddhist literature
-- [OP works catalog](https://github.com/OpenPecha-Data/works/blob/main/works/W24517D08.yml) - 
-- https://github.com/OpenPecha-Data/catalog/blob/master/data/catalog.csv
-- https://github.com/OpenPecha-Data/catalog/blob/master/data/alignments.csv
+- [OP Works catalog](https://github.com/OpenPecha-Data/works/blob/main/works/W24517D08.yml) - work catalog
+- [OPF catalog](https://github.com/OpenPecha-Data/catalog/blob/master/data/catalog.csv - contains all instances of I#, D# and O#
+- [A# Alignment catalog](https://github.com/OpenPecha-Data/catalog/blob/master/data/alignments.csv)
+- [W# Work](https://github.com/OpenPecha-Data/works/blob/main/works/W24517D08.yml) - information about a work
 
 
 # Scholar (semi-structured etext content)
