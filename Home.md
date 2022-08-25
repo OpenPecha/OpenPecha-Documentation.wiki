@@ -5,6 +5,7 @@
 
 
 **Tibetan OCR**
+* [BDRC and Google Books](https://github.com/OpenPecha/Wiki/wiki/BDRC-and-Google-Books)
 * Challenges with Tibetan OCR
 
 
