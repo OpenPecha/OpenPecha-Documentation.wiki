@@ -20,3 +20,4 @@
 **Housekeeping**
 * [How to Fill Out RFXs](https://github.com/OpenPecha/Wiki/wiki/How-to-Fill-Out-RFXs#notes-from-discussion-with-mikko)
 * [OpenPecha style guide](https://github.com/OpenPecha/Wiki/wiki/OpenPecha-style-guide)
+* [Esukhia Work Culture](https://github.com/OpenPecha/Wiki/wiki/Esukhia-Work-Culture)
