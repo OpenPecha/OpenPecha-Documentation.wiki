@@ -1,0 +1,1 @@
+If you are facing any issues with project setup, please contact @10zinten.
