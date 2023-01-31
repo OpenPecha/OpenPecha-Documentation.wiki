@@ -69,17 +69,6 @@ pre-commit install
 
 ---
 
-## Testing
-
-
-```bash
-pytest
-coverage run -m pytest
-coverage report -m
-```
-
----
-
 ## Development
 
 
@@ -93,3 +82,15 @@ dependencies = [
   "antx>=0.1.4",
 ]
 ```
+
+---
+
+## Testing
+
+
+```bash
+pytest
+coverage run -m pytest
+coverage report -m
+```
+
