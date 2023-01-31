@@ -7,47 +7,56 @@
   - [Packages and Importing modules](https://docs.python.org/3/tutorial/modules.html#packages)
 - `pre-commit` to ensure every code changes are following OpenPecha's code quality standards.
 
-## Coding Style
+### Coding Style
 
 - [`Black`](https://github.com/psf/black) (code formatter)
 - [`flake8`](https://github.com/PyCQA/flake8) (linter)
 - [`mypy`](https://github.com/python/mypy) (static type checker)
 
-## Documentation
+### Documentation
 
 - [pydocsstyle](https://github.com/PyCQA/pydocstyle)
 - [Google Style Python Docstring](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html)
 
-## Testing
+### Testing
 
 - [`pytest`](https://github.com/pytest-dev/pytest) (unit test)
 - [`coverage.py`](https://github.com/nedbat/coveragepy) (test coverage should be above 80%)
 
+---
+
 ## Project Setup
 
-### Setup Environment
 
-1. Create environment
+### Prerequisite
+
+- make sure you have created your project repo using [OpenPecha Project Template](https://github.com/OpenPecha/openpecha-project-template/generate).
+- make sure you have cloned your repo onto your local machine.
+- make sure you are inside your project repo.
+
+### 1. Setup Environment
+
+1.1. Create environment
 
 ```bash
 python3 -m venv .venv
 ```
 
-2. Activate environment
+1.2. Activate environment
 
-   1. Mac/Linux
+1.2.1 Mac/Linux
 
-   ```bash
-   source .venv/bin/activate
-   ```
+```bash
+source .venv/bin/activate
+```
 
-   2. Window
+1.2.2 Window
 
-   ```cdm
-    .\venv\Scripts\activate
-   ```
+```cdm
+ .\venv\Scripts\activate
+```
 
-### Installing project
+### 2. Install
 
 ```bash
 pip install -U pip
@@ -56,9 +65,12 @@ pip install .[dev]
 pre-commit install
 ```
 
-Note: `zsh` users need to escape `[]`, like `\[dev\]`
+> Note: `zsh` users need to escape `[]`, like `\[dev\]`
 
-### Testing
+---
+
+## Testing
+
 
 ```bash
 pytest
@@ -66,7 +78,12 @@ coverage run -m pytest
 coverage report -m
 ```
 
-## Add Dependencies
+---
+
+## Development
+
+
+### Add Dependencies
 
 ```python
 [project]
