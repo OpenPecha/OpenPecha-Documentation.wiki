@@ -20,7 +20,9 @@
    * in project kanban board to track the work items
 
 **How should you start developing?**
+
 Once the RFC is ready, 
+
 - Create new repo using our [openpecha-project-template](https://github.com/OpenPecha/openpecha-project-template/generate).
 - Make a kanban board in the project repo(name should be same as repo name)
 - Transfer the RFC(issue in Requests repo) to new project repo
