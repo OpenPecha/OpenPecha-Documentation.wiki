@@ -94,6 +94,12 @@ PYTHONPATH=src pytest --cov <project_name>
 ```
 Note: please, replace `<project_name>` with your project name
 
+### Test Coverage Details
+```bash
+coverage html
+```
+
+then open `./htmlcov/index.html` in your preferred web browser.
 ---
 ### Need Help?
 - Contact [Tenzin](https://github.com/10zinten) or [Tenzin Kaldan](https://github.com/kaldan007) via [Discord](https://discord.com/invite/7GFpPFSTeA) 
