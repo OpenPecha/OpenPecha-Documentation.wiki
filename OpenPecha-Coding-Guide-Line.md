@@ -89,9 +89,8 @@ dependencies = [
 
 
 ```bash
-pytest
-coverage run -m pytest
-coverage report -m
+PYTHONPATH=src pytest
+PYTHONPATH=src pytest --cov <project_name>
 ```
 
 ---
