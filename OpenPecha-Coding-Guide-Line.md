@@ -95,6 +95,5 @@ coverage report -m
 ```
 
 ---
-If you are facing any issues with project setup, please contact any of the members below:
-- [Tenzin](https://github.com/10zinten)
-- [Tenzin Kaldan](https://github.com/kaldan007)
+### Need Help?
+- Contact [Tenzin](https://github.com/10zinten) or [Tenzin Kaldan](https://github.com/kaldan007) via [Discord](https://discord.com/invite/7GFpPFSTeA) 
