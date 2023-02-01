@@ -92,6 +92,7 @@ dependencies = [
 PYTHONPATH=src pytest
 PYTHONPATH=src pytest --cov <project_name>
 ```
+Note: please, replace `<project_name>` with your project name
 
 ---
 ### Need Help?
