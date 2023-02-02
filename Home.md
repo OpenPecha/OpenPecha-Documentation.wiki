@@ -1,5 +1,11 @@
 ## Contents
 
+**Developer guidelines**
+* [Esukhia Work Culture](https://github.com/OpenPecha/Wiki/wiki/Esukhia-Work-Culture)
+* [OpenPecha Coding Guide Line](https://github.com/OpenPecha/Wiki/wiki/OpenPecha-Coding-Guide-Line)
+* [Workflow for OpenPecha developers](https://github.com/OpenPecha/Wiki/wiki/Workflow-for-OpenPecha-developers)
+* [How to Fill Out RFXs](https://github.com/OpenPecha/Wiki/wiki/How-to-Fill-Out-RFXs#notes-from-discussion-with-mikko)
+
 **About OpenPecha**
 * [What is OpenPecha](https://github.com/OpenPecha/Wiki/wiki/What-is-OpenPecha%3F)
 * [What is OpenPecha](https://github.com/OpenPecha/Wiki/wiki/What-is-OpenPecha%3F)
@@ -16,10 +22,5 @@
 **Pedurma བཀའ་བསྟན་དཔེ་བསྡུར་མ།**
 * [Creating a clean digital pedurma](https://github.com/OpenPecha/Wiki/wiki/Creating-a-clean-digital-pedurma)
 
-
-**Developer guidelines**
-* [How to Fill Out RFXs](https://github.com/OpenPecha/Wiki/wiki/How-to-Fill-Out-RFXs#notes-from-discussion-with-mikko)
+**Miscellaneous**
 * [OpenPecha style guide](https://github.com/OpenPecha/Wiki/wiki/OpenPecha-style-guide)
-* [Esukhia Work Culture](https://github.com/OpenPecha/Wiki/wiki/Esukhia-Work-Culture)
-* [OpenPecha Coding Guide Line](https://github.com/OpenPecha/Wiki/wiki/OpenPecha-Coding-Guide-Line)
-* [Workflow for OpenPecha developers](https://github.com/OpenPecha/Wiki/wiki/Workflow-for-OpenPecha-developers)
