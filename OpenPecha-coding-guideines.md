@@ -1,13 +1,13 @@
 ## General
 
-- use [_OpenPecha Project Template_](https://github.com/OpenPecha/openpecha-project-template/generate) to create new project.
+- Use [_OpenPecha Project Template_](https://github.com/OpenPecha/openpecha-project-template/generate) to create new project.
 - `python` version >= `3.8`
-- all project should be python installable `python package`.
-  - [Packaging Python Projects](https://packaging.python.org/en/latest/tutorials/packaging-projects/)
-  - [Packages and Importing modules](https://docs.python.org/3/tutorial/modules.html#packages)
-- `pre-commit` to ensure every code changes are following OpenPecha's code quality standards.
+- Every project should be a Python installable `python package`.
+  - [Packaging Python projects](https://packaging.python.org/en/latest/tutorials/packaging-projects/)
+  - [Packages and importing modules](https://docs.python.org/3/tutorial/modules.html#packages)
+- `pre-commit` to ensure all code changes follow OpenPecha's code quality standards.
 
-### Coding Style
+### Coding style
 
 - [`Black`](https://github.com/psf/black) (code formatter)
 - [`flake8`](https://github.com/PyCQA/flake8) (linter)
@@ -25,16 +25,16 @@
 
 ---
 
-## Project Setup
+## Project setup
 
 
-### Prerequisite
+### Prerequisites
 
-- make sure you have created your project repo using [OpenPecha Project Template](https://github.com/OpenPecha/openpecha-project-template/generate).
-- make sure you have cloned your repo onto your local machine.
-- make sure you are inside your project repo.
+- Make sure you have created your project repo using the [OpenPecha project template](https://github.com/OpenPecha/openpecha-project-template/generate).
+- Make sure you have cloned your repo onto your local machine.
+- Make sure you are inside your project repo.
 
-### 1. Setup Environment
+### 1. Setup environment
 
 1.1. Create environment
 
@@ -72,7 +72,7 @@ pre-commit install
 ## Development
 
 
-### Add Dependencies
+### Add dependencies
 
 ```python
 [project]
@@ -92,16 +92,16 @@ dependencies = [
 PYTHONPATH=src pytest
 PYTHONPATH=src pytest --cov <project_name>
 ```
-Note: please, replace `<project_name>` with your project name
+> **Note** Please, replace `<project_name>` with your project name.
 
 ### Test Coverage Details
 ```bash
 coverage html
 ```
 
-then open `./htmlcov/index.html` in your preferred web browser.
+Then open `./htmlcov/index.html` in your preferred web browser.
 
 
 ---
-### Need Help?
-- Contact [Tenzin](https://github.com/10zinten) or [Tenzin Kaldan](https://github.com/kaldan007) via [Discord](https://discord.com/invite/7GFpPFSTeA) 
+### Need help?
+- Contact [Tenzin](https://github.com/10zinten) or [Tenzin Kaldan](https://github.com/kaldan007) on [Discord](https://discord.com/invite/7GFpPFSTeA) 
