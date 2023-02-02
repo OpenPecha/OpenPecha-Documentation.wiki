@@ -1,8 +1,8 @@
 ## Contents
 
 **Developer guidelines**
-* [Esukhia Work Culture](https://github.com/OpenPecha/Wiki/wiki/Esukhia-Work-Culture)
-* [OpenPecha Coding Guide Line](https://github.com/OpenPecha/Wiki/wiki/OpenPecha-Coding-Guide-Line)
+* [OpenPecha Work Culture](https://github.com/OpenPecha/Wiki/wiki/Esukhia-Work-Culture)
+* [OpenPecha coding guideines](https://github.com/OpenPecha/Wiki/wiki/OpenPecha-coding-guideines)
 * [Workflow for OpenPecha developers](https://github.com/OpenPecha/Wiki/wiki/Workflow-for-OpenPecha-developers)
 * [How to Fill Out RFXs](https://github.com/OpenPecha/Wiki/wiki/How-to-Fill-Out-RFXs#notes-from-discussion-with-mikko)
 
