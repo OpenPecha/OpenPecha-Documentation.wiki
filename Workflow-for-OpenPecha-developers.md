@@ -6,10 +6,15 @@ Review the RFW and [create an RFC](https://github.com/OpenPecha/Requests/issues/
 
 1. Understanding the work
 1. Considering several possible solutions
-1. Understanding their pros and cons of each solution
+1. Understanding the pros and cons of each solution
 1. Choosing the best solution
-1. Creating a plan that will lead to success
 1. Filling out the RFC
+
+all the sections apart from the workphases are documentation
+work phases
+
+
+
 1. Submitting it in the [Requests repo](https://github.com/OpenPecha/Requests/) 
 
 See [How fill out an RFC](#) for specific directions.
@@ -18,7 +23,7 @@ See [How fill out an RFC](#) for specific directions.
 
 ## 2. Get the RFC approved
 
-1. Let management know that the RFC is ready for review.
+1. Let the RFW owners and RFC reviewers know that the RFC is ready for review.
 1. Meet on-one-one with each member of the management team to go over the RFC.
 1. Integrate management's suggestions.
 1. Submit the RFC for management to sign off on.
