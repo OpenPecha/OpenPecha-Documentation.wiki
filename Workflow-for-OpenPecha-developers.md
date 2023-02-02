@@ -9,12 +9,6 @@ Review the RFW and [create an RFC](https://github.com/OpenPecha/Requests/issues/
 1. Understanding the pros and cons of each solution
 1. Choosing the best solution
 1. Filling out the RFC
-
-all the sections apart from the workphases are documentation
-work phases
-
-
-
 1. Submitting it in the [Requests repo](https://github.com/OpenPecha/Requests/) 
 
 See [How fill out an RFC](#) for specific directions.
